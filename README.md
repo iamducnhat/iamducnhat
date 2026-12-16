@@ -1,20 +1,10 @@
-# 👋 Hi there, I'm Nhat
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/night.png">
+  <img src="./assets/night.gif" alt="nguyndnhat. A red thread runs from a village lit by tiny windows to a figure in a blue coat beneath a moon of silver yarn.">
+</picture>
 
-🎓 I'm a Computer Science student at VinUniversity  
-💡 Passionate about building thoughtful tech that solves real problems  
-🌱 Currently exploring AI, SwiftUI, and system design  
-🌏 Dreaming big: global impact through innovation & empathy
+I’m Nhat, a computer science student at VinUniversity. I built [Canvas Course Sync](https://github.com/iamducnhat/canvas-course-sync) so I can tell whether a deadline moved or I just remembered it wrong.
 
-## 🧠 What I'm Working On
-- 🧪 Personal research into AI and human decision-making
-- 📱 iOS remote control system for low-latency interactions
+I drew the banner in code. The lettering comes from [Rethink Sans VN](https://github.com/iamducnhat/rethink-sans-vn), my adaptation of Rethink Sans for Vietnamese.
 
-## ⚙️ Tech Stack
-![Python](https://img.shields.io/badge/-Python-333?style=flat&logo=python)
-![Swift](https://img.shields.io/badge/-Swift-333?style=flat&logo=swift)
-![C++](https://img.shields.io/badge/-C++-333?style=flat&logo=c%2b%2b)
-![Git](https://img.shields.io/badge/-Git-333?style=flat&logo=git)
-
-## 📫 Let's Connect
-- 💼 [LinkedIn](linkedin.com/in/nhat-nguyen-duc-0b3b0a1b7)
-- 📬 Email: iamducnhat@gmail.com
+[Email](mailto:iamducnhat@gmail.com) · [LinkedIn](https://www.linkedin.com/in/nhat-nguyen-duc-0b3b0a1b7/)
